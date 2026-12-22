@@ -3,10 +3,10 @@ description: "A collection of Lint rules for Dart and Flutter projects. #lints"
 version: 1.1.0
 topics: [lint, lints, analysis]
 
-homepage: https://github.com/silvaquill/flakes
-documentation: https://github.com/silvaquill/flakes/wiki
-repository: https://github.com/silvaquill/flakes
-issue_tracker: https://github.com/silvaquill/flakes/issues
+homepage: https://github.com/robsonsilv4/flakes
+documentation: https://github.com/robsonsilv4/flakes/wiki
+repository: https://github.com/robsonsilv4/flakes
+issue_tracker: https://github.com/robsonsilv4/flakes/issues
 
 environment:
   sdk: ^3.14.0

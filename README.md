@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/silvaquill/flakes/main/assets/logo.png" height="200" alt="The flakes package logo." />
+  <img src="https://raw.githubusercontent.com/robsonsilv4/flakes/main/assets/logo.png" height="200" alt="The flakes package logo." />
 </p>
 
 # Flakes
@@ -88,4 +88,4 @@ Note that not all _lints_ can be fixed automatically, so you'll still need to _f
 
 This package is inspired by other lint packages, like [very_good_analysis](https://pub.dev/packages/very_good_analysis) and [lint](https://pub.dev/packages/lint).
 
-Developed with 💙 by [Robson Silva](https://github.com/silvaquill).
+Developed with 💙 by [Robson Silva](https://github.com/robsonsilv4).
