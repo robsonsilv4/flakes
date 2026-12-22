@@ -55,6 +55,8 @@ linter:
 
     # Adding rules
     public_member_api_docs: true
+    migrate_design_widgets: true # Flutter >= 3.47
+    flutter_style_todos: true
 ```
 
 ## Integrations
