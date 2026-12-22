@@ -1,6 +1,6 @@
 name: flakes
 description: "A collection of Lint rules for Dart and Flutter projects. #lints"
-version: 1.1.0
+version: 2.0.0
 topics: [lint, lints, analysis]
 
 homepage: https://github.com/robsonsilv4/flakes

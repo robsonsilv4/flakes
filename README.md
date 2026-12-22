@@ -30,7 +30,7 @@ Or manually add to your `pubspec.yaml`:
 
 ```yaml
 dev_dependencies:
-  flakes: ^1.0.0
+  flakes: ^2.0.0
 ```
 
 And run `dart pub get` or `flutter pub get`.

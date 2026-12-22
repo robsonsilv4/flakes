@@ -1,4 +1,4 @@
-# Unreleased
+# 2.0.0
 
 - Updated lints from very_good_analysis 11.1.0
 - Bumped minimum Dart SDK to 3.14.0
